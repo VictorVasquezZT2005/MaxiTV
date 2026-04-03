@@ -1,0 +1,4 @@
+<resources>
+
+    <style name="Theme.MaxiTV" parent="Theme.AppCompat.DayNight.NoActionBar" />
+</resources>
